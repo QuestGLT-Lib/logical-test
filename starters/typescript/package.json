@@ -1,0 +1,12 @@
+{
+  "name": "developer-logic-assessment-ts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "tsx --test solution.test.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
